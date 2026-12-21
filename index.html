@@ -137,10 +137,21 @@ footer{text-align:center;padding:24px;font-size:14px;background:var(--bg2)}
 .pd .row{justify-content:flex-start}.cl{align-items:flex-start}.cr{flex-direction:row-reverse;text-align:left}
 nav{justify-content:flex-start;gap:20px;padding:14px 18px}.nm{font-size:8.4vw}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.nm i,.tag,.ph,.rv{opacity:1;transform:none;filter:none}}
+.rs{display:grid;grid-template-columns:1.1fr 1fr;gap:4vw;align-items:center}
+.rs .bd{display:inline-block;background:var(--y);color:#00002a;font-weight:800;font-size:14px;border-radius:10px;padding:4px 12px;margin-bottom:14px}
+.rs h3{font-size:clamp(20px,2.2vw,28px);line-height:1.3;margin:0 0 14px}
+.rs .au{opacity:.85;font-size:15px}
+.rs ul{padding-left:20px}.rs li{margin:6px 0}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.gal a{display:block;border:3px solid var(--y);border-radius:14px;overflow:hidden;background:#fff}
+.gal a:first-child{grid-column:1/3}
+.gal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.gal a:hover img{transform:scale(1.04)}
+@media(max-width:800px){.rs{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<nav><a href="#home">Home</a><a href="#about">About Me</a><a href="#skill">Skill</a><a href="#background">Background</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+<nav><a href="#home">Home</a><a href="#about">About Me</a><a href="#skill">Skill</a><a href="#background">Background</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
 
 <section id="home">
 <div class="ht">
@@ -183,16 +194,36 @@ nav{justify-content:flex-start;gap:20px;padding:14px 18px}.nm{font-size:8.4vw}}
 <div class="ed"><span class="ci">AI</span><div><h4>IIT &amp; Cisco Networking Academy</h4><ul><li><span class="y">Professional Certificate in Artificial Intelligence</span></li><li><span class="y">Introduction to Modern AI</span></li></ul></div></div>
 </div>
 <div><h3>Experience</h3>
-<div class="ed"><span class="ci">R26</span><div><h4>SLIIT Research Project (R26-IT-152)</h4><ul><li><span class="y">AI Itinerary Generator – Sri Lanka Trip Planner</span></li></ul><small>Cleaned 344 attractions and 921 hotels, built over 120,000 rows of labelled training data in Excel, and trained and measured five Random Forest models.</small></div></div>
+<div class="ed"><span class="ci">R26</span><div><h4>SLIIT Research Project (R26-IT-152)</h4><ul><li><span class="y">AI Itinerary Generator – Sri Lanka Trip Planner</span></li><li><span class="y">Paper presented at IEEE ICAC 2026</span></li></ul><small>Cleaned 344 attractions and 921 hotels, built over 120,000 rows of labelled training data in Excel, and trained and measured five Random Forest models.</small></div></div>
 <div class="ed"><span class="ci">SLIoT</span><div><h4>SLIoT Challenge 2026</h4><ul><li><span class="y">Smart Green Pulse – Plant Monitoring System</span></li></ul><small>Analysed a 5,000-row sensor dataset, forecast watering needs with Linear Regression, and built a 1,461-question dataset for the plant-care chatbot.</small></div></div>
 </div></div>
+</section>
+
+<section id="research" class="alt">
+<div class="pill rv">Research <b style="color:#fff">&amp; Publication</b></div>
+<div class="rs rv">
+<div>
+<span class="bd">IEEE ICAC 2026 · Paper Presented</span>
+<h3>TourCeylon: An AI-Based Integrated Tourism Safety and Itinerary Platform with Multilingual Emergency Response, Ayurvedic Medical and Wellness Matching, and Crowd Prediction for Sri Lanka</h3>
+<p class="au">Savin De Silva, <b class="y">Rochelle Wanniarachchi</b>, Maneth De Silva, Abinaya Rajasekara, Harshanath Buddika, Samantha Rajapaksha</p>
+<ul>
+<li>Presented at the <b>8th IEEE International Conference on Advancements in Computing (ICAC 2026)</b>, 9–10 December 2026, SLIIT, Malabe.</li>
+<li>Based on our SLIIT research project (R26-IT-152). My part was the <b>AI Itinerary Generator</b>: cleaning the travel data and training and measuring five Random Forest models (see Project 01).</li>
+</ul>
+</div>
+<div class="gal">
+<a href="#" data-img="media/icac_certificate.jpg" data-title="ICAC 2026 Certificate of Presentation"><img src="media/icac_certificate.jpg" alt="ICAC 2026 certificate of presentation" loading="lazy"></a>
+<a href="#" data-img="media/icac_stage.jpg" data-title="IEEE ICAC 2026, SLIIT Malabe"><img src="media/icac_stage.jpg" alt="ICAC 2026 conference stage" loading="lazy"></a>
+<a href="#" data-img="media/icac_group.jpg" data-title="ICAC 2026 participants"><img src="media/icac_group.jpg" alt="ICAC 2026 group photo" loading="lazy"></a>
+</div>
+</div>
 </section>
 
 <section id="projects">
 <div class="pill rv">Notable <b style="color:#fff">Projects</b></div>
 <div class="pj rv"><div class="pt"><b>01</b><h3>AI Itinerary Generator<br>Sri Lanka Trip Planner</h3></div>
 <div class="vid"><video controls preload="metadata" poster="media/itinerary_poster.jpg" playsinline><source src="media/itinerary_demo.mp4" type="video/mp4">Your browser cannot play this video.</video></div>
-<div class="pd"><p>My part of <b>Tour Ceylon</b>, a Sri Lanka trip-planning app (SLIIT research project R26-IT-152). The user describes the trip they want, and the planner builds a <b>day-by-day itinerary</b> with attractions, visit times and hotels that fit the budget. Behind it are <b>cleaned travel datasets</b> and <b>five Random Forest models</b>. My data analysis work is shown below.</p>
+<div class="pd"><p>My part of <b>Tour Ceylon</b>, a Sri Lanka trip-planning app (SLIIT research project R26-IT-152). The user describes the trip they want, and the planner builds a <b>day-by-day itinerary</b> with attractions, visit times and hotels that fit the budget. Behind it are <b>cleaned travel datasets</b> and <b>five Random Forest models</b>. The research paper was <b>presented at IEEE ICAC 2026</b>. My data analysis work is shown below.</p>
 <div class="row"><span class="btn" style="text-decoration:none;opacity:.75">Private university repository</span></div></div>
 <div class="da">
 <h4>Data analysis work</h4>
